@@ -1,0 +1,54 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What is the capital of France?",
+      "answer": "Paris"
+    },
+    {
+      "id": 2,
+      "question": "What does HTTP stand for in web addresses?",
+      "answer": "HyperText Transfer Protocol"
+    },
+    {
+      "id": 3,
+      "question": "How many continents are there on Earth?",
+      "answer": "Seven"
+    },
+    {
+      "id": 4,
+      "question": "What is the chemical symbol for gold?",
+      "answer": "Au"
+    },
+    {
+      "id": 5,
+      "question": "Who wrote the play 'Romeo and Juliet'?",
+      "answer": "William Shakespeare"
+    },
+    {
+      "id": 6,
+      "question": "What year did World War II end?",
+      "answer": "1945"
+    },
+    {
+      "id": 7,
+      "question": "What is the largest planet in our solar system?",
+      "answer": "Jupiter"
+    },
+    {
+      "id": 8,
+      "question": "In programming, what does API stand for?",
+      "answer": "Application Programming Interface"
+    },
+    {
+      "id": 9,
+      "question": "What is the smallest country in the world?",
+      "answer": "Vatican City"
+    },
+    {
+      "id": 10,
+      "question": "Who painted the Mona Lisa?",
+      "answer": "Leonardo da Vinci"
+    }
+  ]
+}
